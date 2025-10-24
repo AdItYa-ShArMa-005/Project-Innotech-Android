@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1043408410847",
+    "project_id": "medical-triage-system-5685f",
+    "storage_bucket": "medical-triage-system-5685f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043408410847:android:f38454f969ae45436bb16a",
+        "android_client_info": {
+          "package_name": "com.example.triagesystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfWouBabREvNGHlpyW_iJEgEItgwsUJpk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
